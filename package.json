@@ -1,7 +1,7 @@
 {
-  "name": "@dvt3d/maplibre-three-plugin",
-  "version": "1.7.1",
-  "repository": "https://github.com/dvt3d/maplibre-three-plugin.git",
+  "name": "@luk3to/maplibre-three-plugin",
+  "version": "1.7.2",
+  "repository": "https://github.com/luk3to/maplibre-three-plugin.git",
   "author": "cavencj <cavencj@gmail.com>",
   "license": "Apache-2.0",
   "type": "module",
